@@ -7,7 +7,7 @@
 ## Authors
 
 * **Mustafa Abdallah**, School of Applied and Creative Computing, Purdue University
-* **Mohammad Ryiad Al-Eiadeh**, College of Engineering and IT, Ajman University. ORCID: [0000-0003-3924-0979](https://orcid.org/0000-0003-3924-0979), m.aleiadeh@ajman.ac.ae
+* **Mohammad Ryiad Al-Eiadeh**, College of Engineering and IT, Ajman University.
 
 Authors are listed alphabetically; both contributed equally to the implementation.
 
@@ -29,7 +29,7 @@ Defenders can deploy the predicted set directly, or evaluate only those few cand
 
 | | Content |
 |---|---|
-| **Raw data** | The attack graphs: a 100-graph real-world testbed (DER, SCADA, E-commerce, VoIP) and a 1000-graph synthetic testbed. |
+| **Raw data** | The attack graphs: graphs real-world testbed (DER, SCADA, E-commerce, VoIP) and a 1000-graph synthetic testbed. |
 | **Tabular data** | For every graph, the extracted features (`MetaLearning_*_Graphs.csv`) and the cost-reduction matrix over all 27 strategies (`Performance_Matrix_*_Graphs.csv`). |
 | **Hand-crafted feature code (Java)** | GA attack simulation, the allocation strategies and feature extraction. |
 | **AUTO-SEC-ML code (Python)** | `auto_sec_ml.py` builds the strategy sets, trains and evaluates the learners. `make_tables.py` generates all tables and figures from the CSVs. |
@@ -39,7 +39,7 @@ Defenders can deploy the predicted set directly, or evaluate only those few cand
 ## Hand-crafted features
 
 <!-- Diagram of all stages of the hand-crafted feature pipeline -->
-![Hand-crafted feature pipeline](figures/handcrafted_pipeline.png)
+<img width="1490" height="838" alt="image" src="https://github.com/user-attachments/assets/90e59930-df13-4340-ba61-6cca4b430dc2" />
 
 Latent embeddings (random walks, skip-gram, GNNs) capture complex structure, but they are opaque, so a defender cannot see *why* a strategy was recommended. We therefore describe each attack graph with **23 domain-driven features**, each with a direct security meaning.
 
