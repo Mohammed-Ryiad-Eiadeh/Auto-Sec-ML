@@ -6,8 +6,8 @@
 
 ## Authors
 
-* **Mustafa Abdallah**, School of Applied and Creative Computing, Purdue University
 * **Mohammad Ryiad Al-Eiadeh**, College of Engineering and IT, Ajman University.
+* **Mustafa Abdallah**, School of Applied and Creative Computing, Purdue University
 
 Authors are listed alphabetically; both contributed equally to the implementation.
 
